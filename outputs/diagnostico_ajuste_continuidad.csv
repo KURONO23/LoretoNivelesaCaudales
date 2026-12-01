@@ -1,19 +1,19 @@
 ﻿estacion,comid,fecha_inicio_pronostico,fecha_obs_usada,nivel_obs_usado,primer_nivel_bruto,offset_aplicado,primer_nivel_ajustado,diferencia_control_m,dias_desde_obs,ajuste_continuidad,advertencia_ajuste
-Santa Clotilde,9032282,2026-11-25,2026-11-25,4.818,9.439,-4.621,4.818,0.0,0,Sí,Offset alto: -4.62 m. Revisar estación.
-Bellavista,9036028,2026-11-25,2026-11-25,2.522,5.639,-3.116,2.522,0.0,0,Sí,Offset alto: -3.12 m. Revisar estación.
-Timicurillo,9036459,2026-11-25,2026-11-25,7.405,13.058,-5.653,7.405,0.0,0,Sí,Offset alto: -5.65 m. Revisar estación.
-Puerto Almendra,9037610,2026-11-25,2026-11-21,3.22,8.06,-4.84,3.22,0.0,4,Sí,Offset alto: -4.84 m. Revisar estación.
-Santa María de Nanay,9037738,2026-11-25,2026-11-25,3.13,7.638,-4.508,3.13,0.0,0,Sí,Offset alto: -4.51 m. Revisar estación.
-ENAPU,9038134,2026-11-25,2026-11-25,4.76,8.134,-3.374,4.76,0.0,0,Sí,Offset alto: -3.37 m. Revisar estación.
-Tamshiyacu,9038269,2026-11-25,2026-11-25,2.742,7.986,-5.243,2.742,0.0,0,Sí,Offset alto: -5.24 m. Revisar estación.
-Puerto Alegria,9038835,2026-11-25,2026-11-25,10.268,16.338,-6.071,10.268,0.0,0,Sí,Offset alto: -6.07 m. Revisar estación.
-Santa Rosa,9039635,2026-11-25,2026-11-25,3.57,9.664,-6.094,3.57,0.0,0,Sí,Offset alto: -6.09 m. Revisar estación.
-Borja,9040208,2026-11-25,2026-11-25,3.682,8.09,-4.408,3.682,0.0,0,Sí,Offset alto: -4.41 m. Revisar estación.
-San Regis,9040439,2026-11-25,2026-11-25,4.655,4.666,-0.011,4.655,0.0,0,Sí,Ajuste aplicado
-Nauta,9040454,2026-11-25,2026-11-25,6.658,12.138,-5.481,6.658,0.0,0,Sí,Offset alto: -5.48 m. Revisar estación.
-Genaro Herrera,9042214,2026-11-25,2026-11-25,8.555,12.229,-3.674,8.555,0.0,0,Sí,Offset alto: -3.67 m. Revisar estación.
-Angamos,9043370,2026-11-25,2026-11-25,4.265,16.136,-11.871,4.265,0.0,0,Sí,Offset alto: -11.87 m. Revisar estación.
-Requena,9043425,2026-11-25,2026-11-25,7.45,12.89,-5.44,7.45,0.0,0,Sí,Offset alto: -5.44 m. Revisar estación.
-Lagunas,9043597,2026-11-25,2026-11-25,4.863,9.189,-4.327,4.863,0.0,0,Sí,Offset alto: -4.33 m. Revisar estación.
-Yurimaguas,9046779,2026-11-25,2026-11-25,129.05,134.055,-5.005,129.05,0.0,0,Sí,Offset alto: -5.00 m. Revisar estación.
-Contamana,9053555,2026-11-25,2026-11-25,7.75,11.399,-3.649,7.75,0.0,0,Sí,Offset alto: -3.65 m. Revisar estación.
+Santa Clotilde,9032282,2026-11-25,2026-11-25,4.818,9.412,-4.594,4.818,0.0,0,Sí,Offset alto: -4.59 m. Revisar estación.
+Bellavista,9036028,2026-11-25,2026-11-25,2.522,5.847,-3.325,2.522,0.0,0,Sí,Offset alto: -3.32 m. Revisar estación.
+Timicurillo,9036459,2026-11-25,2026-11-25,7.405,13.076,-5.671,7.405,0.0,0,Sí,Offset alto: -5.67 m. Revisar estación.
+Puerto Almendra,9037610,2026-11-25,2026-11-21,3.22,8.251,-5.031,3.22,0.0,4,Sí,Offset alto: -5.03 m. Revisar estación.
+Santa María de Nanay,9037738,2026-11-25,2026-11-25,3.13,7.894,-4.764,3.13,0.0,0,Sí,Offset alto: -4.76 m. Revisar estación.
+ENAPU,9038134,2026-11-25,2026-11-25,4.76,8.615,-3.855,4.76,0.0,0,Sí,Offset alto: -3.86 m. Revisar estación.
+Tamshiyacu,9038269,2026-11-25,2026-11-25,2.742,7.997,-5.255,2.742,0.0,0,Sí,Offset alto: -5.25 m. Revisar estación.
+Puerto Alegria,9038835,2026-11-25,2026-11-25,10.268,16.406,-6.138,10.268,0.0,0,Sí,Offset alto: -6.14 m. Revisar estación.
+Santa Rosa,9039635,2026-11-25,2026-11-25,3.57,9.697,-6.127,3.57,0.0,0,Sí,Offset alto: -6.13 m. Revisar estación.
+Borja,9040208,2026-11-25,2026-11-25,3.682,8.152,-4.47,3.682,0.0,0,Sí,Offset alto: -4.47 m. Revisar estación.
+San Regis,9040439,2026-11-25,2026-11-25,4.655,5.381,-0.726,4.655,0.0,0,Sí,Ajuste aplicado
+Nauta,9040454,2026-11-25,2026-11-25,6.658,12.185,-5.528,6.658,0.0,0,Sí,Offset alto: -5.53 m. Revisar estación.
+Genaro Herrera,9042214,2026-11-25,2026-11-25,8.555,12.28,-3.725,8.555,0.0,0,Sí,Offset alto: -3.73 m. Revisar estación.
+Angamos,9043370,2026-11-25,2026-11-25,4.265,16.286,-12.021,4.265,0.0,0,Sí,Offset alto: -12.02 m. Revisar estación.
+Requena,9043425,2026-11-25,2026-11-25,7.45,13.217,-5.767,7.45,0.0,0,Sí,Offset alto: -5.77 m. Revisar estación.
+Lagunas,9043597,2026-11-25,2026-11-25,4.863,9.171,-4.309,4.863,0.0,0,Sí,Offset alto: -4.31 m. Revisar estación.
+Yurimaguas,9046779,2026-11-25,2026-11-25,129.05,134.021,-4.971,129.05,0.0,0,Sí,Offset alto: -4.97 m. Revisar estación.
+Contamana,9053555,2026-11-25,2026-11-25,7.75,11.572,-3.822,7.75,0.0,0,Sí,Offset alto: -3.82 m. Revisar estación.

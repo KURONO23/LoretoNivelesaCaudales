@@ -1,19 +1,19 @@
 ﻿estacion,comid,fecha_inicio_pronostico,fecha_obs_usada,nivel_obs_usado,primer_nivel_bruto,offset_aplicado,primer_nivel_ajustado,diferencia_control_m,dias_desde_obs,ajuste_continuidad,advertencia_ajuste
-Santa Clotilde,9032282,2026-12-11,2026-12-04,5.49,9.584,-4.094,5.49,0.0,7,Sí,Offset alto: -4.09 m. Revisar estación.
-Bellavista,9036028,2026-12-11,2026-12-04,3.21,5.976,-2.766,3.21,0.0,7,Sí,Offset alto: -2.77 m. Revisar estación.
-Timicurillo,9036459,2026-12-11,2026-11-30,7.092,14.321,,14.321,,11,No,Observado muy antiguo para ajuste: 11 días
-Puerto Almendra,9037610,2026-12-11,2026-12-04,10.67,9.727,0.943,10.67,0.0,7,Sí,Ajuste aplicado
-Santa María de Nanay,9037738,2026-12-11,2026-12-04,4.94,9.394,-4.454,4.94,0.0,7,Sí,Offset alto: -4.45 m. Revisar estación.
-ENAPU,9038134,2026-12-11,2026-12-04,5.74,10.532,-4.792,5.74,0.0,7,Sí,Offset alto: -4.79 m. Revisar estación.
-Tamshiyacu,9038269,2026-12-11,2026-12-04,3.42,9.085,-5.665,3.42,0.0,7,Sí,Offset alto: -5.67 m. Revisar estación.
-Puerto Alegria,9038835,2026-12-11,2026-12-04,10.72,17.508,-6.788,10.72,0.0,7,Sí,Offset alto: -6.79 m. Revisar estación.
-Santa Rosa,9039635,2026-12-11,2026-12-04,4.22,10.444,-6.224,4.22,0.0,7,Sí,Offset alto: -6.22 m. Revisar estación.
-Borja,9040208,2026-12-11,2026-12-04,6.05,8.412,-2.362,6.05,0.0,7,Sí,Offset alto: -2.36 m. Revisar estación.
-San Regis,9040439,2026-12-11,2026-12-11,9.535,9.206,0.329,9.535,0.0,0,Sí,Ajuste aplicado
-Nauta,9040454,2026-12-11,2026-12-02,6.06,13.727,,13.727,,9,No,Observado muy antiguo para ajuste: 9 días
-Genaro Herrera,9042214,2026-12-11,2026-12-04,8.92,13.874,-4.954,8.92,0.0,7,Sí,Offset alto: -4.95 m. Revisar estación.
-Angamos,9043370,2026-12-11,2026-12-04,4.46,18.026,-13.566,4.46,0.0,7,Sí,Offset alto: -13.57 m. Revisar estación.
-Requena,9043425,2026-12-11,2026-12-03,7.38,13.931,,13.931,,8,No,Observado muy antiguo para ajuste: 8 días
-Lagunas,9043597,2026-12-11,2026-12-04,8.83,9.836,-1.006,8.83,0.0,7,Sí,Ajuste aplicado
-Yurimaguas,9046779,2026-12-11,2026-12-04,132.82,135.542,-2.722,132.82,0.0,7,Sí,Offset alto: -2.72 m. Revisar estación.
-Contamana,9053555,2026-12-11,2026-12-04,9.54,12.634,-3.094,9.54,0.0,7,Sí,Offset alto: -3.09 m. Revisar estación.
+Santa Clotilde,9032282,2026-12-12,2026-12-04,5.49,9.487,,9.487,,8,No,Observado muy antiguo para ajuste: 8 días
+Bellavista,9036028,2026-12-12,2026-12-04,3.21,5.987,,5.987,,8,No,Observado muy antiguo para ajuste: 8 días
+Timicurillo,9036459,2026-12-12,2026-11-30,7.092,14.321,,14.321,,12,No,Observado muy antiguo para ajuste: 12 días
+Puerto Almendra,9037610,2026-12-12,2026-12-04,10.67,9.715,,9.715,,8,No,Observado muy antiguo para ajuste: 8 días
+Santa María de Nanay,9037738,2026-12-12,2026-12-04,4.94,9.368,,9.368,,8,No,Observado muy antiguo para ajuste: 8 días
+ENAPU,9038134,2026-12-12,2026-12-04,5.74,10.446,,10.446,,8,No,Observado muy antiguo para ajuste: 8 días
+Tamshiyacu,9038269,2026-12-12,2026-12-04,3.42,9.085,,9.085,,8,No,Observado muy antiguo para ajuste: 8 días
+Puerto Alegria,9038835,2026-12-12,2026-12-04,10.72,17.505,,17.505,,8,No,Observado muy antiguo para ajuste: 8 días
+Santa Rosa,9039635,2026-12-12,2026-12-04,4.22,10.443,,10.443,,8,No,Observado muy antiguo para ajuste: 8 días
+Borja,9040208,2026-12-12,2026-12-04,6.05,8.285,,8.285,,8,No,Observado muy antiguo para ajuste: 8 días
+San Regis,9040439,2026-12-12,2026-12-12,9.657,9.268,0.389,9.657,0.0,0,Sí,Ajuste aplicado
+Nauta,9040454,2026-12-12,2026-12-02,6.06,13.727,,13.727,,10,No,Observado muy antiguo para ajuste: 10 días
+Genaro Herrera,9042214,2026-12-12,2026-12-04,8.92,13.901,,13.901,,8,No,Observado muy antiguo para ajuste: 8 días
+Angamos,9043370,2026-12-12,2026-12-04,4.46,17.892,,17.892,,8,No,Observado muy antiguo para ajuste: 8 días
+Requena,9043425,2026-12-12,2026-12-03,7.38,13.923,,13.923,,9,No,Observado muy antiguo para ajuste: 9 días
+Lagunas,9043597,2026-12-12,2026-12-04,8.83,9.834,,9.834,,8,No,Observado muy antiguo para ajuste: 8 días
+Yurimaguas,9046779,2026-12-12,2026-12-04,132.82,135.542,,135.542,,8,No,Observado muy antiguo para ajuste: 8 días
+Contamana,9053555,2026-12-12,2026-12-04,9.54,12.729,,12.729,,8,No,Observado muy antiguo para ajuste: 8 días

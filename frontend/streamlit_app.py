@@ -61,6 +61,11 @@ SELLO_FILES = [
 DIAS_OBS_GRAFICO = 5
 MAX_DIAS_OBS_GRAFICO = 7
 
+ESTACIONES_EXCLUIDAS_VISOR = {
+    "FLOR DE PUNGA",
+    "SAN LORENZO",
+}
+
 
 # ============================================================
 # ESTILOS
@@ -676,6 +681,7 @@ def cargar_estaciones_gpkg(gpkg_path: str) -> pd.DataFrame:
 
     out = out.dropna(subset=["estacion", "comid", "lat", "lon"]).copy()
     out = out[out["estacion"].str.strip() != ""].copy()
+    out = out[~out["estacion_norm"].isin(ESTACIONES_EXCLUIDAS_VISOR)].copy()
 
     if out.empty:
         return pd.DataFrame()
@@ -2279,6 +2285,9 @@ if faltantes:
     st.stop()
 
 validar_columnas_pronostico(pron)
+
+if "estacion" in pron.columns:
+    pron = pron[~pron["estacion"].apply(normalizar_texto).isin(ESTACIONES_EXCLUIDAS_VISOR)].copy()
 
 historico_ok = validar_columnas_historico(historico)
 

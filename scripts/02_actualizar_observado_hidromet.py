@@ -88,13 +88,13 @@ ESTACIONES_API = {
     68: "SANTA MARIA DE NANAY",
     63: "SAN REGIS",
     65: "SANTA CLOTILDE",
-    25: "SAN LORENZO",
+    # 25: "SAN LORENZO",  # Retirada de la API hidrológica HidroMet (404)
     35: "BORJA",
     42: "ENAPU",
     48: "LAGUNAS",
     56: "PUERTO ALMENDRAS",
     45: "GENARO HERRERA",
-    24: "FLOR DE PUNGA",
+    # 24: "FLOR DE PUNGA",  # Retirada de la API hidrológica HidroMet (404)
     32: "ANGAMOS",
     77: "YURIMAGUAS",
     54: "PUERTO ALEGRIA",

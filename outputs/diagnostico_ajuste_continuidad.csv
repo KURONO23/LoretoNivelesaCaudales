@@ -1,19 +1,19 @@
 ﻿estacion,comid,fecha_inicio_pronostico,fecha_obs_usada,nivel_obs_usado,primer_nivel_bruto,offset_aplicado,primer_nivel_ajustado,diferencia_control_m,dias_desde_obs,ajuste_continuidad,advertencia_ajuste
-Santa Clotilde,9032282,2026-12-31,2026-12-29,8.24,8.588,-0.348,8.24,0.0,2,Sí,Ajuste aplicado
-Bellavista,9036028,2026-12-31,2026-12-29,7.08,6.909,0.171,7.08,0.0,2,Sí,Ajuste aplicado
-Timicurillo,9036459,2026-12-31,2026-11-30,7.092,13.746,,13.746,,31,No,Observado muy antiguo para ajuste: 31 días
-Puerto Almendra,9037610,2026-12-31,2026-12-23,14.85,13.006,,13.006,,8,No,Observado muy antiguo para ajuste: 8 días
-Santa María de Nanay,9037738,2026-12-31,2026-12-29,8.38,9.289,-0.909,8.38,0.0,2,Sí,Ajuste aplicado
-ENAPU,9038134,2026-12-31,2026-12-29,10.17,9.869,0.301,10.17,0.0,2,Sí,Ajuste aplicado
-Tamshiyacu,9038269,2026-12-31,2026-12-09,6.93,8.458,,8.458,,22,No,Observado muy antiguo para ajuste: 22 días
-Puerto Alegria,9038835,2026-12-31,2026-12-29,16.29,16.563,-0.273,16.29,0.0,2,Sí,Ajuste aplicado
-Santa Rosa,9039635,2026-12-31,2026-12-29,10.03,10.219,-0.189,10.03,0.0,2,Sí,Ajuste aplicado
-Borja,9040208,2026-12-31,2026-12-29,6.35,7.822,-1.472,6.35,0.0,2,Sí,Ajuste aplicado
-San Regis,9040439,2026-12-31,2026-12-31,10.193,9.989,0.204,10.193,0.0,0,Sí,Ajuste aplicado
-Nauta,9040454,2026-12-31,2026-12-29,11.37,12.859,-1.489,11.37,0.0,2,Sí,Ajuste aplicado
-Genaro Herrera,9042214,2026-12-31,2026-12-29,12.98,14.137,-1.157,12.98,0.0,2,Sí,Ajuste aplicado
-Angamos,9043370,2026-12-31,2026-12-29,9.46,18.094,-8.634,9.46,0.0,2,Sí,Offset alto: -8.63 m. Revisar estación.
-Requena,9043425,2026-12-31,2026-12-29,11.85,13.941,-2.091,11.85,0.0,2,Sí,Offset alto: -2.09 m. Revisar estación.
-Lagunas,9043597,2026-12-31,2026-12-18,8.45,9.225,,9.225,,13,No,Observado muy antiguo para ajuste: 13 días
-Yurimaguas,9046779,2026-12-31,2026-12-18,131.61,134.234,,134.234,,13,No,Observado muy antiguo para ajuste: 13 días
-Contamana,9053555,2026-12-31,2026-12-29,11.46,12.224,-0.764,11.46,0.0,2,Sí,Ajuste aplicado
+Santa Clotilde,9032282,2027-01-01,2026-12-29,8.24,9.599,-1.359,8.24,0.0,3,Sí,Ajuste aplicado
+Bellavista,9036028,2027-01-01,2026-12-29,7.08,7.39,-0.31,7.08,0.0,3,Sí,Ajuste aplicado
+Timicurillo,9036459,2027-01-01,2026-11-30,7.092,14.834,,14.834,,32,No,Observado muy antiguo para ajuste: 32 días
+Puerto Almendra,9037610,2027-01-01,2026-12-23,14.85,9.791,,9.791,,9,No,Observado muy antiguo para ajuste: 9 días
+Santa María de Nanay,9037738,2027-01-01,2026-12-29,8.38,9.198,-0.818,8.38,0.0,3,Sí,Ajuste aplicado
+ENAPU,9038134,2027-01-01,2026-12-29,10.17,11.371,-1.201,10.17,0.0,3,Sí,Ajuste aplicado
+Tamshiyacu,9038269,2027-01-01,2026-12-09,6.93,9.523,,9.523,,23,No,Observado muy antiguo para ajuste: 23 días
+Puerto Alegria,9038835,2027-01-01,2026-12-29,16.29,19.366,-3.076,16.29,0.0,3,Sí,Offset alto: -3.08 m. Revisar estación.
+Santa Rosa,9039635,2027-01-01,2026-12-29,10.03,11.198,-1.168,10.03,0.0,3,Sí,Ajuste aplicado
+Borja,9040208,2027-01-01,2026-12-29,6.35,9.109,-2.759,6.35,0.0,3,Sí,Offset alto: -2.76 m. Revisar estación.
+San Regis,9040439,2027-01-01,2027-01-01,10.24,10.838,-0.598,10.24,0.0,0,Sí,Ajuste aplicado
+Nauta,9040454,2027-01-01,2026-12-29,11.37,13.901,-2.531,11.37,0.0,3,Sí,Offset alto: -2.53 m. Revisar estación.
+Genaro Herrera,9042214,2027-01-01,2026-12-29,12.98,14.907,-1.927,12.98,0.0,3,Sí,Offset alto: -1.93 m. Revisar estación.
+Angamos,9043370,2027-01-01,2026-12-29,9.46,18.295,-8.835,9.46,0.0,3,Sí,Offset alto: -8.83 m. Revisar estación.
+Requena,9043425,2027-01-01,2026-12-29,11.85,13.789,-1.939,11.85,0.0,3,Sí,Offset alto: -1.94 m. Revisar estación.
+Lagunas,9043597,2027-01-01,2026-12-18,8.45,9.733,,9.733,,14,No,Observado muy antiguo para ajuste: 14 días
+Yurimaguas,9046779,2027-01-01,2026-12-18,131.61,134.463,,134.463,,14,No,Observado muy antiguo para ajuste: 14 días
+Contamana,9053555,2027-01-01,2026-12-29,11.46,13.01,-1.55,11.46,0.0,3,Sí,Offset alto: -1.55 m. Revisar estación.
